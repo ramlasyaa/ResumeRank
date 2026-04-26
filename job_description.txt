@@ -1,0 +1,34 @@
+Software Engineer Intern — AI/ML Team
+
+We are looking for a motivated and technically strong intern to join our AI/ML team.
+The ideal candidate has strong fundamentals in machine learning, natural language processing,
+and hands-on experience with Python and deep learning frameworks.
+
+Required Skills:
+- Python (NumPy, Pandas, Scikit-learn)
+- Machine Learning fundamentals (classification, regression, clustering)
+- Natural Language Processing (NLP) — text preprocessing, TF-IDF, embeddings
+- Deep Learning frameworks — TensorFlow or PyTorch
+- Data analysis and visualization (Matplotlib, Seaborn)
+- Git version control
+- SQL or NoSQL databases
+
+Nice to Have:
+- Experience with LLMs or Transformer models (BERT, GPT)
+- Computer Vision experience (OpenCV, CNNs)
+- API development (FastAPI or Flask)
+- Cloud platforms (AWS, GCP, or Azure)
+- Published research or open-source contributions
+
+Responsibilities:
+- Build and evaluate machine learning models
+- Work on NLP pipelines for text classification and information extraction
+- Collaborate on AI product features with senior engineers
+- Write clean, documented, and tested code
+- Participate in code reviews and sprint planning
+
+About You:
+- Final-year student or recent graduate in Computer Science, AI, Data Science, or related field
+- Strong coding skills in Python
+- Good communication skills
+- Curious, self-driven, and eager to learn
